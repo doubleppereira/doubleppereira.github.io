@@ -45,9 +45,15 @@
     ],
     "work": [
       {
+        "company": "Mixmax",
+        "title": "Senior Software Engineer (Contract)",
+        "years": "May 2026 – Jul 2026",
+        "description": "Replatformed the marketing website from HubSpot to Astro, raising the SEO score to 98%. Built an AI-assisted authoring layer (Claude Code skills, context files) that cut content delivery time by 60%.\nTech stack: Astro, TypeScript, Playwright."
+      },
+      {
         "company": "YLD",
         "title": "Senior Software Developer - Dapps",
-        "years": "July 2025 – Present",
+        "years": "July 2025 – Apr 2026",
         "description": "Fintech-focused projects including crypto and trading.\nTech stack: ReactJS, NextJS, NestJS, Node.JS, Typescript."
       },
       {
