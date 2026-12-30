@@ -2,7 +2,7 @@
   "main": {
     "name": "Pedro Pereira",
     "description": "I'm a software engineer from Portugal creating software solutions for companies of all sizes",
-    "image": "profilepic.jpg",
+    "image": "portrait.jpg",
     "bio": "Experienced Software Engineer with 14 years in software development. Strong analytical and creative skills. Detail-oriented team player with expertise in Frontend development and a solid Full-Stack background. Experienced in Backend, Mobile, and Cloud development.",
     "email": "doublep.rafael@gmail.com",
     "phone": "(+351) 911065461",
@@ -45,86 +45,107 @@
     ],
     "work": [
       {
+        "company": "Mixmax",
+        "title": "Senior Software Engineer (Contract)",
+        "art": "window",
+        "years": "May 2026 – Present",
+        "description": "Rebuilt the marketing website, moving 735 pages from HubSpot to Astro and Vercel in about two months and raising the SEO score to 98%.\nCut content delivery time by 60% with an AI-assisted authoring layer (Claude Code skills, context files).\nBuilt a new self-serve checkout for a company-wide pricing change, with embedded Stripe payments and an A/B-tested landing page.\nRedesigned user onboarding with an interactive product tour inside Gmail, now the default for all new users.\nStrengthened privacy and security with safe deletion of customer files across multiple services, and resolved 8 security issues.\nDelivered call reporting across reports, exports and AI assistants, backfilling about 178,000 records with zero mismatches.\nTech stack: TypeScript, React, Node.js, Astro, AWS, MongoDB, Claude Code."
+      },
+      {
         "company": "YLD",
         "title": "Senior Software Developer - Dapps",
-        "years": "July 2025 – Present",
+        "art": "steps",
+        "years": "July 2025 – Apr 2026",
         "description": "Fintech-focused projects including crypto and trading.\nTech stack: ReactJS, NextJS, NestJS, Node.JS, Typescript."
       },
       {
         "company": "Lukso",
         "title": "Senior Software Developer - Dapps (Part-time)",
+        "art": "halfOrbit",
         "years": "July 2025 – Feb 2026",
         "description": "Maintaining the Onboarding app with improvements and bug fixes.\nTech stack: ReactJS, NextJS, NestJS, Node.JS, Typescript."
       },
       {
         "company": "Lukso",
         "title": "Senior Software Developer - Dapps",
+        "art": "orbit",
         "years": "Oct 2023 – July 2025",
         "description": "Development and maintenance of my.universalprofile.cloud Dapp. Maintainer of WebComponents library using lit & Typescript. React Native features on the UP wallet for iOS and Android.\nTech stack: ReactJS, ReactNative, Expo, NextJS, VueJS, NestJS, NodeJS, Typescript."
       },
       {
         "company": "Teya",
         "title": "Software Developer",
+        "art": "card",
         "years": "Apr 2023 – Oct 2023",
         "description": "Onboarding app used by internal sales agents to onboard new customers.\nTech stack: ReactJS, NextJS, NestJS, Node.JS, Typescript."
       },
       {
         "company": "Stablehouse",
         "title": "Senior Software Developer",
+        "art": "vault",
         "years": "Jun 2022 – Apr 2023",
         "description": "Web application, mobile application, and revamped public website.\nTech stack: ReactJS, ReactNative, Node.JS, C#, ASP.Net Core, .Net 7, Typescript."
       },
       {
         "company": "OLX Group",
         "title": "Senior Software Developer",
+        "art": "wheel",
         "years": "May 2021 – May 2022",
         "description": "Motors Department — new revenue and business client engagement solutions.\nTech stack: ReactJS, Typescript, NextJS, PHP."
       },
       {
         "company": "Rows",
         "title": "Senior Software Developer",
+        "art": "rows",
         "years": "Sep 2019 – Mar 2021",
         "description": "Development of a web application.\nTech stack: JS, ReactJS, Mobx, GraphQL."
       },
       {
         "company": "Pear Tree Software",
         "title": "Founder & Senior Software Developer",
+        "art": "tree",
         "years": "Feb 2016 – Aug 2019",
         "description": "Founded company providing software consultancy. Contractor at Activision, Demonware, AON, EasyTrip.\nTech stack: C#, ReactJS, NodeJS, Asp.Net Core, SQL Server."
       },
       {
         "company": "eMaint",
         "title": "Senior Application Developer",
+        "art": "gear",
         "years": "Jan 2015 – Feb 2016",
         "description": "Tech stack: C#, Asp.Net MVC5, AngularJS, ReactJS, WebApi, SQL Server."
       },
       {
         "company": "MobileAware",
         "title": "Lead Windows Phone Developer",
+        "art": "tiles",
         "years": "Jan 2014 – Dec 2014",
         "description": "Tesco Mobile app and UI Library.\nTech stack: C#, MVVM, Windows Platform."
       },
       {
         "company": "Pixalert",
         "title": "Contract Software Developer",
+        "art": "pixels",
         "years": "Jul 2013 – Dec 2013",
         "description": "Tech stack: C#, Asp.Net MVC3, Javascript, WebApi, SQL Server."
       },
       {
         "company": "ISA",
         "title": "Software Developer",
+        "art": "bolt",
         "years": "Jun 2012 – Jul 2013",
         "description": "Energy sector.\nTech stack: C#, Asp.Net MVC3, Silverlight, Javascript."
       },
       {
         "company": "INFOS",
         "title": "Software Developer",
+        "art": "barcode",
         "years": "Mar 2011 – Jun 2012",
         "description": "Retail market.\nTech stack: C#, MVVM, WCF, WPF, SQL Server."
       },
       {
         "company": "HIS",
         "title": "WPF Software Developer",
+        "art": "cross",
         "years": "Sep 2009 – Mar 2011",
         "description": "Health software for hospitals and health units.\nTech stack: C#, MVVM, WCF, WPF, SQL Server."
       }
