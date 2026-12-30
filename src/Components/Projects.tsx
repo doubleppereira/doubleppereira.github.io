@@ -1,31 +1,22 @@
-interface ProjectsProps {
-  projects: Project[];
-}
+type ProjectsProps = { projects: Project[] };
 
-const Projects = ({ projects }: ProjectsProps) => {
-  return (
-    <section className="projects" id="projects">
-      <div className="section-header reveal">
-        <span className="section-number">04 — Projects</span>
-        <h2>Selected work</h2>
-      </div>
-      <div className="projects-grid">
-        {projects.map((p, i) => (
-          <a
-            key={p.url}
-            className={`project-card reveal reveal-delay-${i % 4}`}
-            href={p.url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div className="project-title">{p.title}</div>
-            <div className="project-cat">{p.category}</div>
-            <div className="project-link">Visit project ↗</div>
+const Projects = ({ projects }: ProjectsProps) => (
+  <section className="projects" id="projects">
+    <h2>Selected work</h2>
+    <ul className="project-stack">
+      {projects.map(({ title, category, url }) => (
+        <li key={url}>
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            <span className="project-title">{title}</span>
+            <span className="project-cat">{category}</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18L18 6M8 6h10v10" />
+            </svg>
           </a>
-        ))}
-      </div>
-    </section>
-  );
-};
+        </li>
+      ))}
+    </ul>
+  </section>
+);
 
 export default Projects;

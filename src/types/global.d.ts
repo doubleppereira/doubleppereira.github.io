@@ -47,6 +47,7 @@ declare global {
   interface Work {
     company: string;
     title: string;
+    art?: string;
     years: string;
     description: string;
   }
@@ -67,9 +68,5 @@ declare global {
     resume: ResumeInfo;
     portfolio: PortfolioInfo;
     testimonials: Testimonial[];
-  }
-
-  interface Window {
-    _revealIo?: IntersectionObserver;
   }
 }

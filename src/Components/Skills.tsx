@@ -1,33 +1,19 @@
-interface SkillsProps {
-  skills: SkillGroup[];
-}
+type SkillsProps = { skills: SkillGroup[] };
 
-const Skills = ({ skills }: SkillsProps) => {
-  return (
-    <section className="skills" id="skills">
-      <div className="section-header reveal">
-        <span className="section-number">02 — Skills</span>
-        <h2>My toolkit</h2>
-      </div>
-      <div className="skills-grid">
-        {skills.map((group, i) => {
-          const delay = `reveal-delay-${Math.min(i % 4, 3)}`;
-          return (
-            <div key={group.category} className={`skill-group reveal ${delay}`}>
-              <div className="skill-group-label">{group.category}</div>
-              <ul className="skill-tags">
-                {group.items.map((item) => (
-                  <li key={item} className="skill-tag">
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          );
-        })}
-      </div>
-    </section>
-  );
-};
+const Skills = ({ skills }: SkillsProps) => (
+  <section className="skills" id="skills">
+    <h2>My toolkit</h2>
+    <dl className="skills-list">
+      {skills.map(({ category, items }) => (
+        <div key={category} className="skill-row">
+          <dt>{category}</dt>
+          {items.map((item) => (
+            <dd key={item}>{item}</dd>
+          ))}
+        </div>
+      ))}
+    </dl>
+  </section>
+);
 
 export default Skills;

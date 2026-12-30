@@ -1,0 +1,75 @@
+.job {
+  min-height: 168px;
+  padding-top: 24px;
+}
+.job-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1.4fr 1fr;
+  gap: 20px 48px;
+  animation: job-in 0.5s var(--ease);
+}
+.job h3 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.job-meta {
+  margin-top: 6px;
+  color: var(--muted);
+}
+.job-summary {
+  max-width: 56ch;
+}
+.job-achievements {
+  display: grid;
+  grid-column: 2 / -1;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.job-achievements + .job-tech {
+  grid-column: 2 / -1;
+}
+.job-tech {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 4px 16px;
+  list-style: none;
+  font-weight: 600;
+}
+@keyframes job-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@media (max-width: 1000px) {
+  .job-inner {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .job-achievements,
+  .job-achievements + .job-tech {
+    grid-column: 1;
+  }
+  .job {
+    min-height: 330px;
+  }
+}
+
+@media (max-width: 640px) {
+  .job-achievements {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .job-inner {
+    animation: none;
+  }
+}

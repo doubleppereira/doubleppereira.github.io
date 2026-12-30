@@ -1,72 +1,64 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { GithubIcon, LinkedInIcon } from './Icons';
 
-interface NavProps {
-  main: MainData;
-}
+type NavProps = { main: MainData };
+
+const LINKS = [
+  { href: '#experience', label: 'Experience' },
+  { href: '#about', label: 'About' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#booking', label: 'Book a call' },
+];
 
 const Nav = ({ main }: NavProps) => {
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 60);
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
+  const [open, setOpen] = useState(false);
   const linkedin = main.social.find((s) => s.name === 'linkedin')?.url;
 
   return (
-    <nav className={`site-nav${scrolled ? ' scrolled' : ''}`}>
-      <a className="nav-logo" href="#home">
+    <nav className={`site-nav${open ? ' open' : ''}`} aria-label="Main">
+      <a className="nav-logo" href="#home" aria-label="Back to top">
         PP
       </a>
-      <ul className="nav-links">
-        <li>
-          <a href="#about">About</a>
-        </li>
-        <li>
-          <a href="#skills">Skills</a>
-        </li>
-        <li>
-          <a href="#experience">Experience</a>
-        </li>
-        <li>
-          <a href="#projects">Projects</a>
-        </li>
-        <li>
-          <a href="#booking">Book a call</a>
-        </li>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={open}
+        aria-controls="nav-links"
+        onClick={() => setOpen((value) => !value)}
+      >
+        Menu
+      </button>
+      <ul className="nav-links" id="nav-links">
+        {LINKS.map(({ href, label }) => (
+          <li key={href}>
+            <a href={href} onClick={() => setOpen(false)}>
+              {label}
+            </a>
+          </li>
+        ))}
       </ul>
       <div className="nav-icons">
         <a
-          className="nav-icon"
           href={main.github}
           target="_blank"
           rel="noopener noreferrer"
-          title="GitHub"
+          aria-label="GitHub"
         >
           <GithubIcon />
         </a>
         {linkedin && (
           <a
-            className="nav-icon"
             href={linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            title="LinkedIn"
+            aria-label="LinkedIn"
           >
             <LinkedInIcon />
           </a>
         )}
-        <a
-          className="nav-icon nav-cv"
-          href={main.resumedownload}
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Download CV"
-        >
-          CV ↓
+        <a href={main.resumedownload} target="_blank" rel="noopener noreferrer">
+          CV
         </a>
       </div>
     </nav>

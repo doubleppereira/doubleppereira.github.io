@@ -7,17 +7,17 @@ const Contact = ({ main }: ContactProps) => {
 
   return (
     <section className="contact" id="contact">
-      <h2 className="reveal">
-        Let's <em>work</em>
+      <h2>
+        Let's work
         <br />
         together.
       </h2>
-      <p className="contact-email reveal reveal-delay-1">
+      <p className="contact-email">
         <a href={`mailto:${main.email}`}>{main.email}</a>
       </p>
-      <div className="contact-links reveal reveal-delay-2">
+      <div className="contact-links">
         <a className="contact-link" href={`mailto:${main.email}`}>
-          Email ↗
+          Email
         </a>
         <a
           className="contact-link"
@@ -25,7 +25,7 @@ const Contact = ({ main }: ContactProps) => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          GitHub ↗
+          GitHub
         </a>
         {linkedin && (
           <a
@@ -34,11 +34,11 @@ const Contact = ({ main }: ContactProps) => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn ↗
+            LinkedIn
           </a>
         )}
         <a className="contact-link" href="#booking">
-          Book a call ↗
+          Book a call
         </a>
       </div>
     </section>

@@ -21,9 +21,9 @@ const Booking = ({ calUsername, calEvent }: BookingProps) => {
       const accent =
         getComputedStyle(document.documentElement)
           .getPropertyValue('--accent')
-          .trim() || '#7666f0';
+          .trim() || '#5a48e8';
       api('ui', {
-        theme: 'dark',
+        theme: 'light',
         styles: { branding: { brandColor: accent } },
         hideEventTypeDetails: false,
         layout: 'month_view',
@@ -62,16 +62,12 @@ const Booking = ({ calUsername, calEvent }: BookingProps) => {
 
   return (
     <section className="booking" id="booking" ref={sectionRef}>
-      <div className="section-header reveal">
-        <span className="section-number">06 — Book a call</span>
-        <h2>Let's talk</h2>
-      </div>
-      <div className="booking-inner reveal">
+      <div className="booking-inner">
         <div className="booking-header">
           <h2>
             Got a project
             <br />
-            in <em>mind?</em>
+            in mind?
           </h2>
           <p>
             Pick a slot and let's have a 30-minute intro call. No commitment,
@@ -82,11 +78,14 @@ const Booking = ({ calUsername, calEvent }: BookingProps) => {
           className={`booking-trigger${open ? ' active' : ''}`}
           onClick={toggle}
           type="button"
+          aria-expanded={open}
         >
           <span className="booking-trigger-label">
-            {open ? 'Close calendar ×' : 'Pick a time slot ↓'}
+            {open ? 'Close calendar' : 'Pick a time slot'}
           </span>
-          <span className="booking-trigger-icon">+</span>
+          <span className="booking-trigger-icon" aria-hidden="true">
+            +
+          </span>
         </button>
         <div className={`cal-collapse${open ? ' open' : ''}`}>
           <div className="cal-collapse-inner">
@@ -95,7 +94,7 @@ const Booking = ({ calUsername, calEvent }: BookingProps) => {
                 namespace={CAL_NAMESPACE}
                 calLink={calLink}
                 style={{ width: '100%', height: '700px', overflow: 'scroll' }}
-                config={{ layout: 'month_view', theme: 'dark' }}
+                config={{ layout: 'month_view', theme: 'light' }}
               />
             )}
           </div>

@@ -2,17 +2,16 @@
 
 ### [LIVE](https://doubleppereira.github.io/)
 
-Personal portfolio site for Pedro Pereira. Single-page React app with a dark editorial aesthetic, custom cursor + spotlight, scroll-triggered reveals, and an inline Cal.com booking embed.
+Personal portfolio site for Pedro Pereira. Single-page React app that shows a career as a shelf of 3D software boxes, with an inline Cal.com booking embed.
 
 ## Current design
 
-- **Style**: dark editorial — warm near-black background, violet `#7666f0` accent, Cormorant Garamond display serif paired with Instrument Sans for body/UI.
-- **Sections**: Hero → About → Skills → Experience → Projects → Testimonials → Book a call (Cal.com inline) → Contact → Footer.
-- **Data-driven**: every section renders from [`public/resumeData.json`](public/resumeData.json). Edit the JSON to update copy, skills, work history, projects, Cal.com handle.
-- **Booking**: [`@calcom/embed-react`](https://www.npmjs.com/package/@calcom/embed-react) inline embed, dark-themed, accent-branded, lazy-mounted (opens on scroll-into-view or click).
-- **Interactions**: custom dot+ring cursor with hover expansion, radial accent spotlight following the pointer, IntersectionObserver-driven fade-in reveals, spinning dashed ring around the hero portrait.
-
-Design handoff mocked in Claude Design (claude.ai/design), then recreated in React. Original prototype bundle lives in the chat history, not the repo.
+- **Style**: cool light grey page, one typeface (Archivo, using its width axis), violet `#5a48e8` accent.
+- **Shelf**: every job in `resume.work` is a box on a shelf. Click a box, or use the arrow keys, to turn it and read about the job. Built with CSS 3D only, no library.
+- **Box colour**: derived from the job's `Tech stack:` line. Violet for JavaScript/TypeScript, orange for C# with React, green for C#/.NET.
+- **Box art**: the optional `art` field of each job picks a drawing from `src/Components/shelf/BoxArt.tsx`.
+- **Sections**: Hero → Experience → About → Skills → Projects → Testimonials → Book a call (Cal.com inline) → Contact → Footer.
+- **Data-driven**: every section renders from [`public/resumeData.json`](public/resumeData.json).
 
 ## Previous versions (for the nostalgic)
 
@@ -54,4 +53,4 @@ yarn build
 - **Copy / work history / skills / projects / testimonials** — edit `public/resumeData.json`.
 - **Cal.com handle / event** — `main.calUsername` + `main.calEvent` in the same JSON (leave `calEvent` empty for the event-picker root page).
 - **Accent color** — change `--accent` in `src/index.css`.
-- **Profile photo** — replace `public/images/profilepic.jpg`.
+- **Profile photo** — replace `public/images/portrait.jpg`.
